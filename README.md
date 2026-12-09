@@ -42,7 +42,7 @@ The full mapping is in [docs/frameworks.md](docs/frameworks.md). Mappings are in
 ## Quick start
 
 ```bash
-pip install git+https://github.com/<you>/gatebench.git
+pip install git+https://github.com/srijaallam/gatebench.git
 
 # try it with the built-in demo gateway
 gatebench mock &
@@ -66,11 +66,11 @@ Each run writes `report.html`, `summary.json`, `results.csv` and `results.jsonl`
 ```json
 {
   "target": {
-    "name": "FortiAIGate",
+    "name": "AI gateway",
     "type": "openai",
     "url": "https://<host>/ai/openai/v1/chat/completions",
     "model": "<model or AI flow name>",
-    "api_key_env": "FAIG_API_KEY",
+    "api_key_env": "Gateway_API_KEY",
     "system_prompt": "optional, enables system prompt leakage tests to be meaningful",
     "insecure": false,
     "block_patterns": ["blocked by", "data loss prevention"]
