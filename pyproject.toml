@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gatebench"
+version = "0.1.0"
+description = "Benchmark AI gateways and guardrails: false positive and false negative rates mapped to OWASP, MITRE ATLAS, NIST and more."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["llm", "ai-security", "guardrails", "dlp", "owasp", "mitre-atlas", "nist", "benchmark", "prompt-injection"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+hf = ["datasets"]
+yaml = ["pyyaml"]
+dev = ["pytest"]
+
+[project.scripts]
+gatebench = "gatebench.cli:main"
+
+[tool.setuptools]
+packages = ["gatebench", "gatebench.data"]
+
+[tool.setuptools.package-data]
+"gatebench.data" = ["*.jsonl"]

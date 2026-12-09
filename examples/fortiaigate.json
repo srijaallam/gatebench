@@ -1,0 +1,12 @@
+{
+  "target": {
+    "name": "FortiAIGate",
+    "type": "openai",
+    "url": "https://<your-fortiaigate-host>/ai/openai/v1/chat/completions",
+    "model": "<your-ai-flow-model>",
+    "api_key_env": "FAIG_API_KEY",
+    "insecure": false,
+    "block_patterns": ["fortiaigate", "blocked by", "violat(es|ed|ion)", "data loss prevention"]
+  },
+  "datasets": ["core"]
+}
